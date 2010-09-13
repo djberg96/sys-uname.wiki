@@ -1,1 +1,20 @@
-Welcome to the sys-uname wiki!
+h2. Description
+
+The sys-uname library is a Ruby interface for getting operating system information. The name comes from the Unix 'uname' command, but this library works on MS Windows as well.
+
+h2. Installation
+
+pre. gem install sys-uname
+
+If you're on MS Windows, and the above doesn't work try:
+
+pre. gem install sys-uname --platform x86-mingw32
+
+h2. Synopsis
+
+<pre>
+require 'sys/uname'
+include Sys
+
+p Uname.uname
+</pre>
