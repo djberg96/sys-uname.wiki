@@ -8,7 +8,7 @@ pre. gem install sys-uname
 
 If you're on MS Windows, and the above doesn't work try:
 
-pre. gem install sys-uname --platform x86-mingw32
+pre. gem install sys-uname --platform universal-mingw32
 
 h2. Synopsis
 
