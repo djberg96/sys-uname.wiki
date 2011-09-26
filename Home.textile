@@ -28,11 +28,19 @@ puts Uname.release  # => The operating system release. e.g. "2.2.16-3"
 h3. Solaris Only
 
 <pre>
-puts Uname.architecture # => Returns the instruction set architecture. e.g. "sparc"
-puts Uname.platform     # => The platform identifier. e.g. "SUNW,Sun-Blade-100"
+puts Uname.architecture     # => Returns the instruction set architecture. e.g. "sparc"
+puts Uname.platform         # => The platform identifier. e.g. "SUNW,Sun-Blade-100"
+puts Uname.isa_list         # => List of supported instr. sets, e.g. "amd64 pentium_pro+mmx pentium_pro"
+puts Uname.hw_provider      # => The name of the hardware manufacturer.
+puts Uname.hw_serial_number # => The hardware serial number
+puts Uname.srpc_domain      # => The name of the Secure Remote Procedure Call domain, if any.
+puts Uname.dhcp_cache       # => The boot(1M) interface encoding, in hexidecimal format.
 </pre>
 
 h3. HP-UX Only
 
 <pre>
 puts Uname.id_number # => OS identification number
+</pre>
+
+See the doc/uname.txt file for more detailed descriptions of some of these fields.
