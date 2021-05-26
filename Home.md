@@ -1,18 +1,17 @@
-h2. Description
+### Description
 
 The sys-uname library is a Ruby interface for getting operating system information. The name comes from the Unix 'uname' command, but this library works on MS Windows as well.
 
-h2. Installation
+### Installation
 
-pre. gem install sys-uname
+`gem install sys-uname`
 
 If you're on MS Windows, and the above doesn't work try:
 
-pre. gem install sys-uname --platform universal-mingw32
+`gem install sys-uname --platform universal-mingw32`
 
-h2. Synopsis
-
-<pre>
+### Synopsis
+```ruby
 require 'sys/uname'
 include Sys
 
@@ -23,11 +22,11 @@ puts Uname.nodename # => This is usually, but not necessarily, the same as the s
 puts Uname.machine  # => The machine hardware type. e.g. "i686"
 puts Uname.version  # => The operating system version. e.g. "5.8". Windows includes patch information.
 puts Uname.release  # => The operating system release. e.g. "2.2.16-3"
-</pre>
+```
 
-h3. Solaris Only
+### Solaris Only
 
-<pre>
+```ruby
 puts Uname.architecture     # => Returns the instruction set architecture. e.g. "sparc"
 puts Uname.platform         # => The platform identifier. e.g. "SUNW,Sun-Blade-100"
 puts Uname.isa_list         # => List of supported instr. sets, e.g. "amd64 pentium_pro+mmx pentium_pro"
@@ -35,12 +34,11 @@ puts Uname.hw_provider      # => The name of the hardware manufacturer.
 puts Uname.hw_serial_number # => The hardware serial number
 puts Uname.srpc_domain      # => The name of the Secure Remote Procedure Call domain, if any.
 puts Uname.dhcp_cache       # => The boot(1M) interface encoding, in hexidecimal format.
-</pre>
+```
 
-h3. HP-UX Only
-
-<pre>
+### HP-UX Only
+```ruby
 puts Uname.id_number # => OS identification number
-</pre>
+```
 
 See the doc/uname.txt file for more detailed descriptions of some of these fields.
