@@ -36,6 +36,8 @@ puts Uname.srpc_domain      # => The name of the Secure Remote Procedure Call do
 puts Uname.dhcp_cache       # => The boot(1M) interface encoding, in hexidecimal format.
 ```
 
+Note that future versions of this library may drop Solaris support since it is all but dead at this point.
+
 ### HP-UX Only
 ```ruby
 puts Uname.id_number # => OS identification number
