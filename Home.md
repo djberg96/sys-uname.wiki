@@ -43,7 +43,7 @@ Note that future versions of this library may drop Solaris support since it is a
 puts Uname.id_number # => OS identification number
 ```
 
-See the doc/uname.txt file for more detailed descriptions of some of these fields.
+See the doc/uname.rdoc file for more detailed descriptions of some of these fields.
 
 ### Platform
 ```ruby
