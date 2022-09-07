@@ -44,3 +44,21 @@ puts Uname.id_number # => OS identification number
 ```
 
 See the doc/uname.txt file for more detailed descriptions of some of these fields.
+
+### Platform
+```ruby
+require 'sys/uname' # NOT 'sys/platform'
+include Sys
+
+# On my local Mac
+puts Platform::ARCH # => x86_64
+puts Platform::OS   # => :unix
+puts Platform::IMPL # => :macosx
+
+puts Platform.windows? # => false
+puts Platform.unix?    # => true
+puts Platform.mac?     # => true
+puts Platform.linux?   # => false
+puts Platform.solaris? # => false
+puts Platform.bsd?     # => false (no, Macs don't count)
+```
